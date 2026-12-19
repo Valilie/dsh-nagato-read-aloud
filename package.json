@@ -1,0 +1,37 @@
+{
+  "name": "@local/dsh-nagato-read-aloud",
+  "version": "1.0.0",
+  "private": true,
+  "description": "把助手回复交给长门有希（正常时间线）的声音朗读，音频只在内存中流转，不写入本地。",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "DETAIL.md",
+    "icon.svg"
+  ],
+  "license": "MIT"
+}

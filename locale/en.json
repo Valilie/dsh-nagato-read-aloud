@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Nagato Yuki read-aloud",
+    "description": "Adds a read-aloud button to assistant replies, using the calm Nagato Yuki (normal timeline) voice through tts.haruyuki.cn. Audio streams through memory and is not saved locally."
+  }
+}

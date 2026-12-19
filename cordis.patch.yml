@@ -1,0 +1,4 @@
+- insert:
+    - id: nagato-read-aloud
+      name: '@local/dsh-nagato-read-aloud'
+      config: {}

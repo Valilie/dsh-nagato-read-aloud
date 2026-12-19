@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Nagato Yuki read-aloud">
+  <defs>
+    <linearGradient id="bg" x1="32" y1="24" x2="224" y2="232" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#37316b"/>
+      <stop offset="1" stop-color="#15152f"/>
+    </linearGradient>
+    <linearGradient id="voice" x1="74" y1="78" x2="186" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d9d2ff"/>
+      <stop offset="1" stop-color="#8bb7ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="220" height="220" rx="54" fill="url(#bg)"/>
+  <circle cx="186" cy="70" r="5" fill="#fff" opacity=".75"/>
+  <circle cx="58" cy="192" r="3.5" fill="#a9c8ff" opacity=".7"/>
+  <path d="M59 110h30l38-31a6 6 0 0 1 10 4.7v86.6a6 6 0 0 1-10 4.7l-38-31H59a8 8 0 0 1-8-8v-18a8 8 0 0 1 8-8Z" fill="url(#voice)"/>
+  <path d="M163 99a31 31 0 0 1 0 58M184 81a58 58 0 0 1 0 94" fill="none" stroke="#a9c8ff" stroke-width="11" stroke-linecap="round"/>
+</svg>
